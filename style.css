@@ -4,4 +4,5 @@
 h1{
     color: blue;
     background-color: lightcoral;
+    border: 2px solid black;
 }
